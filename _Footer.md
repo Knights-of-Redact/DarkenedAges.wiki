@@ -1,1 +1,1 @@
-[![Trust ██ like █████. Be ███████.](https://raw.githubusercontent.com/Knights-of-Redact/DarkenedAges/master/thumbnail.png)](https://knights-of-redact.github.io/DarkenedAges/)
+<p align="center"><a href="https://knights-of-redact.github.io/DarkenedAges/"><img alt="Trust ██ like █████. Be ███████." src="https://raw.githubusercontent.com/Knights-of-Redact/DarkenedAges/master/thumbnail.png"></a></p>
