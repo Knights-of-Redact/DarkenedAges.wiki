@@ -43,7 +43,6 @@ Whether Alice does all that or not, `dasend.py` also saved the messages in Alice
     subject: Rule proposal
 
     # ./unredact.py DA1434...
-    ...
 
 So she copy/pastes the unredact command she needs, and can view the entire message
 
