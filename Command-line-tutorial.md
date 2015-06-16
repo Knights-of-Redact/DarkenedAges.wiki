@@ -6,7 +6,7 @@ In this example, Alice is a woman who owns the `@alice` twister account, and pla
         First rule of fright club:
         Nobody talks about fright club,
         unless ███ ███████.
-        ^D
+        ␄
 
 **Note:** these are not "real" redactions. Alice is a prankster.
 
