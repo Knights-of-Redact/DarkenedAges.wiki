@@ -73,4 +73,4 @@ She can also see what `broyo` and `sandyclaws` would understand from this messag
 
 #### Your turn
 
-The pastee.org urls on this page are "real" (unless it's older than a year already). Feel free to `./daget.py` them for practice.
+The pastee.org urls on this page are "real" (unless it's been a year already). Feel free to `./daget.py` them for practice.
