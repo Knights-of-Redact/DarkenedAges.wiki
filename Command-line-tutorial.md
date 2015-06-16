@@ -1,5 +1,5 @@
 #### Terminology:
-In this example, Alice is a woman who owns the `@alice` twister account, and plays the character `alice` in the `#DarkenedAges` game. In "reality", there's no `alice` [players.csv](https://github.com/Knights-of-Redact/DarkenedAges/blob/master/players.csv). Although `bob` and `carol` are just as "unreal", the trusteed in this tale are "real" players. Nevertheless, the DMs (direct messages) mentioned in this example weren't actually sent to them, but you can pretend that they were and you have intercepted all or some of them.
+In this example, Alice is a woman who owns the `@alice` twister account, and plays the character `alice` in the `#DarkenedAges` game. In "reality", there's no `alice` in [players.csv](https://github.com/Knights-of-Redact/DarkenedAges/blob/master/players.csv). Although `bob` and `carol` are just as "unreal", the trusteed in this tale are "real" players. Nevertheless, the DMs (direct messages) mentioned in this example weren't actually sent to them, but you can pretend that they were and you have intercepted all or some of them.
 
 #### Alice sends a message
 
