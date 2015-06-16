@@ -71,7 +71,7 @@ She can also see what `broyo` and `sandyclaws` would understand from this messag
     Nobody talks about fright club,
     ██████ █████████ ███████.
 
-*Note that the last word contains a `.` (that's a giveaway), while the word before it is longer that 3 characters (because utf-8), but nice try, Alice.*
+*Note that the last word contains a `.` (that's a giveaway), while the word before it is longer than 3 characters (because utf-8), but nice try, Alice.*
 #### Your turn
 
 The pastee.org urls on this page are "real" (unless it's been a year already). Feel free to `./daget.py` them for practice.
