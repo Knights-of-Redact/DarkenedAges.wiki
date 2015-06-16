@@ -44,7 +44,7 @@ Whether Alice does all that or not, `dasend.py` also saved the messages in Alice
 
     # ./unredact.py DA1434...
 
-So she copy/pastes the unredact command she needs, and can view the entire message
+To view the entire message, Alice copy/pastes the relevant `unredact` command
 
     $ ./unredact.py DA14344363882728
     # Scanning folder darkive/DA14344363882728
