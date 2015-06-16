@@ -71,4 +71,4 @@ She can also see what `broyo` and `sandyclaws` would understand from this messag
     Nobody talks about fright club,
     ██████ █████████ ███████.
 
-**Note:** these pastee urls are live (unless this page is older than a year). Feel free to `./daget.py` them for practice.
+These pastee urls are "real" (unless this page is older than a year). Feel free to `./daget.py` them for practice.
