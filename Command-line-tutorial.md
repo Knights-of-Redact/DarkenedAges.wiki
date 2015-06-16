@@ -5,10 +5,10 @@ In this example, Alice is a woman who owns the `@alice` twister account, and pla
     $ ./dasend.py -s "Rule proposal" alice bob carol
         First rule of fright club:
         Nobody talks about fright club,
-        unless ▒▒▒ ▒▒▒▒▒▒▒.
+        unless ███ ███████.
         ^D
 
-**Note:** that's no how "real" redactions look light (Alice is not *that* cruel).
+**Note:** these are not "real" redactions. Alice is a prankster.
 
 Anyway, here's the output
     # Pasting...
