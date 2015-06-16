@@ -58,7 +58,7 @@ To view the entire message, Alice copy/pastes the relevant `unredact` command
     Nobody talks about fright club,
     unless ███ ███████.
 
-_**Note:** these are not "real" redactions. Alice is a prankster (this _is_ the original text)._
+_**Note:** these are not "real" redactions. Alice is a prankster (this_ is _the original text)._
 
 She can also see what `broyo` and `sandyclaws` would understand from this message if they shared information and [at least one of them] could do `./daget.py https://pastee.org/f9n47#aV4MCJi+B7VJcwZWb33SNKY1K0M=` and `./daget.py https://pastee.org/9rpv#FxJ44XALwcw8BhMTTT1x4jBg7tQ=`
 
