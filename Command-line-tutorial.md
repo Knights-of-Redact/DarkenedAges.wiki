@@ -41,6 +41,7 @@ Whether Alice does all that or not, `dasend.py` also saved the messages in Alice
     recipients: ['bob', 'carol']
     trustees: ['daanii', 'broyo', 'sandyclaws']
     subject: Rule proposal
+
     # ./unredact.py DA1434...
     ...
 
