@@ -2,15 +2,8 @@
 In this example, Alice is a woman who owns the `@alice` twister account, and plays the character `alice` in the `#DarkenedAges` game. In "reality", there's no `alice` [players.csv](https://github.com/Knights-of-Redact/DarkenedAges/blob/master/players.csv). Although `bob` and `carol` are just as "unreal", the trusteed in this tale are "real" players. Nevertheless, the DMs (direct messages) mentioned in this example weren't actually sent to them, but you can pretend that they were and you have intercepted all or some of them.
 
 #### Alice proposes a rule
-    $ ./dasend.py -s "Rule proposal" alice bob carol
-        First rule of fright club:
-        Nobody talks about fright club,
-        unless ███ ███████.
-        ␄
 
-**Note:** these are not "real" redactions. Alice is a prankster.
-
-Anyway, here's the output
+    $ ./dasend.py -s "Rule proposal" alice bob carol < 1strule.txt
     # Pasting...
     # getting paste g27be
     # Hash Matches
@@ -65,7 +58,9 @@ So she copy/pastes the unredact command she needs, and can view the entire messa
     Nobody talks about fright club,
     unless ███ ███████.
 
-She can also see what `broyo` and `sandyclaws` could understand from this message if they shared information and [at least one of them] could do `./daget.py https://pastee.org/f9n47#aV4MCJi+B7VJcwZWb33SNKY1K0M=` and `./daget.py https://pastee.org/9rpv#FxJ44XALwcw8BhMTTT1x4jBg7tQ=`
+**Note:** these are not "real" redactions. Alice is a prankster (this *is* the original text).
+
+She can also see what `broyo` and `sandyclaws` would understand from this message if they shared information and [at least one of them] could do `./daget.py https://pastee.org/f9n47#aV4MCJi+B7VJcwZWb33SNKY1K0M=` and `./daget.py https://pastee.org/9rpv#FxJ44XALwcw8BhMTTT1x4jBg7tQ=`
 
     $ ./unredact.py DA14344363882728 broyo sandyclaws
     # Scanning folder darkive/DA14344363882728
